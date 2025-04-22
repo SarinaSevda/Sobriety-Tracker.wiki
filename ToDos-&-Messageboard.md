@@ -1,4 +1,4 @@
-# Next Chat : ?
+# Next Chat : 11 Uhr, dienstags
 
 # Designated Tasks
 
@@ -9,7 +9,3 @@
 ## Emma
 * research database options for the tracker
 * work on features
-
-# Unspecified
-
-* xxxxxx
