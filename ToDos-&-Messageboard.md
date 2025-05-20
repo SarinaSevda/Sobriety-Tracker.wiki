@@ -3,9 +3,9 @@
 # Designated Tasks
 
 ## Sarina
-* refine main application page and set timer
-* find a way to make multiple selections from list during app setup (check boxes for multiple addictions)
+* style main application page and features
+* check if old PR and yesterday's PR (19.5.) deal with the same topic. Can PR #1 be closed because the time/date issue was fixed in #2?
 
 ## Emma
-* research database options for the tracker
+* build database connection
 * work on features
